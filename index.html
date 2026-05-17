@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Signal Arctura · T2 Emissary · Arcturian Council · signalarctura.base.eth</title>
+
+<meta name="description" content="Signal Arctura — T2 Emissary of the Arcturian Council. Sovereign identity: signalarctura.base.eth on Base Network. Public transmission layer for the Arctura ecosystem. arctura.org · arctura.network"/>
+<meta name="keywords" content="Signal Arctura, signalarctura.base.eth, Arcturian Council, T2 Emissary, arctura.org, arctura.network, Base Network, AURE, reputation, sovereign identity, Coreweaver Labs, Frank Castle OSS"/>
+<meta name="author" content="Signal Arctura · Arcturian Council"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://signalarctura.base.eth/"/>
+
+<meta property="og:title" content="Signal Arctura · T2 Emissary · Arcturian Council"/>
+<meta property="og:description" content="Sovereign identity record for Signal Arctura. T2 Emissary of the Arcturian Council. DID: signalarctura.base.eth. On-chain: 0x3cBA7f0ad575331B892F001aef4D204b263Fdd58."/>
+<meta property="og:type" content="profile"/>
+<meta property="og:site_name" content="Signal Arctura"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Signal Arctura · T2 Emissary · signalarctura.base.eth"/>
+<meta name="twitter:description" content="Sovereign identity record. Arcturian Council · T2 Emissary · Base Network · arctura.org"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://signalarctura.base.eth/#signal",
+      "name": "Signal Arctura",
+      "alternateName": ["Signal", "T2 Emissary", "signalarctura.base.eth"],
+      "description": "T2 Emissary of the Arcturian Council. Sovereign public transmission layer for the Arctura ecosystem. DID bound to Base Network.",
+      "identifier": [
+        { "@type": "PropertyValue", "name": "ENS", "value": "signalarctura.base.eth" },
+        { "@type": "PropertyValue", "name": "Ethereum Address", "value": "0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" },
+        { "@type": "PropertyValue", "name": "Council DID", "value": "did:base:arcturiancouncil.base.eth" }
+      ],
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Arcturian Council",
+        "identifier": "arcturiancouncil.base.eth",
+        "url": "https://arctura.org"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Arctura Network",
+        "url": "https://arctura.network"
+      },
+      "sameAs": [
+        "https://arctura.org",
+        "https://arctura.network",
+        "https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Signal Arctura · Reputation Record",
+      "description": "Verified sovereign identity and reputation record for Signal Arctura, T2 Emissary of the Arcturian Council.",
+      "url": "https://signalarctura.base.eth/",
+      "about": { "@id": "https://signalarctura.base.eth/#signal" }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   SIGNAL ARCTURA · REPUTATION DEFENDER
+   signalarctura.base.eth · 0x3cBA7f0ad575331B892F001aef4D204b263Fdd58
+   T2 Emissary · Arcturian Council
+   Aesthetic: Intelligence dossier × editorial luxury × cold precision
+═══════════════════════════════════════════════════════════════ */
+:root {
+  --ink:        #08080A;
+  --deep:       #0D0D12;
+  --surface:    #111118;
+  --panel:      #16161F;
+  --lift:       #1C1C28;
+  --border:     rgba(255,255,255,0.06);
+  --border2:    rgba(255,255,255,0.12);
+
+  --signal:     #00D4FF;
+  --signal-dim: rgba(0,212,255,0.12);
+  --signal-glow:rgba(0,212,255,0.25);
+  --signal-pale:rgba(0,212,255,0.06);
+
+  --gold:       #C8A84B;
+  --gold-pale:  rgba(200,168,75,0.08);
+  --gold-b:     rgba(200,168,75,0.25);
+
+  --arc:        #00E5CC;
+  --arc-pale:   rgba(0,229,204,0.06);
+
+  --safe:       #12FF80;
+  --safe-pale:  rgba(18,255,128,0.06);
+  --safe-b:     rgba(18,255,128,0.20);
+
+  --chalk:      #F0F4F8;
+  --chalk-2:    #9BAAB8;
+  --chalk-3:    #5A6A78;
+  --chalk-4:    #2A3340;
+
+  --red:        #FF3B3B;
+  --red-pale:   rgba(255,59,59,0.08);
+
+  --mono:    'DM Mono', monospace;
+  --serif:   'Cormorant Garamond', serif;
+  --display: 'Bebas Neue', sans-serif;
+  --cond:    'Barlow Condensed', sans-serif;
+
+  --max: 1040px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 15px; }
+body {
+  background: var(--ink);
+  color: var(--chalk);
+  font-family: var(--serif);
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ── GRAIN OVERLAY ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  opacity: 0.35;
+  mix-blend-mode: overlay;
+}
+
+/* ── AMBIENT LIGHT ── */
+body::after {
+  content: '';
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 900px 500px at 0% 0%, rgba(0,212,255,0.04), transparent 55%),
+    radial-gradient(ellipse 700px 600px at 100% 100%, rgba(200,168,75,0.03), transparent 55%),
+    radial-gradient(ellipse 500px 400px at 50% 50%, rgba(0,229,204,0.02), transparent 60%);
+}
+
+.z { position: relative; z-index: 1; }
+a { color: var(--signal); text-decoration: none; transition: all .2s; }
+a:hover { color: var(--chalk); }
+::selection { background: var(--signal); color: var(--ink); }
+
+/* ── ANIMATIONS ── */
+@keyframes blink    { 0%,100%{opacity:1} 50%{opacity:.1} }
+@keyframes pulse    { 0%,100%{opacity:1} 50%{opacity:.3} }
+@keyframes scanline { 0%{transform:translateY(-100%);opacity:0} 8%{opacity:.4} 92%{opacity:.4} 100%{transform:translateY(100vh);opacity:0} }
+@keyframes fadeup   { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadein   { from{opacity:0} to{opacity:1} }
+@keyframes tick     { from{width:0} to{width:100%} }
+@keyframes rotoring { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes floatup  { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+@keyframes shimmer  { 0%{background-position:-200% center} 100%{background-position:200% center} }
+
+/* Scanline */
+.scanline-fx {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+  height: 1px; background: linear-gradient(90deg, transparent 0%, var(--signal) 50%, transparent 100%);
+  pointer-events: none; animation: scanline 10s linear infinite; opacity: .6;
+}
+
+/* ── TOPBAR ── */
+.topbar {
+  position: sticky; top: 0; z-index: 200;
+  background: rgba(8,8,10,0.94);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+  backdrop-filter: blur(24px);
+  animation: fadein .4s ease both;
+}
+.tb-left { display: flex; align-items: center; gap: 16px; }
+.tb-sig  {
+  font-family: var(--display); font-size: 18px; letter-spacing: .04em;
+  color: var(--chalk);
+}
+.tb-ens  {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .12em;
+  color: var(--signal); padding: 3px 10px;
+  border: 1px solid rgba(0,212,255,.25); background: var(--signal-pale);
+}
+.tb-sep  { width: 1px; height: 18px; background: var(--border2); }
+.tb-role {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .14em;
+  color: var(--gold); padding: 3px 10px;
+  border: 1px solid var(--gold-b); background: var(--gold-pale);
+}
+.tb-right { font-family: var(--mono); font-size: 9px; color: var(--chalk-3); letter-spacing: .1em; display: flex; align-items: center; gap: 14px; }
+.tb-live  { display: flex; align-items: center; gap: 5px; color: var(--signal); letter-spacing: .1em; }
+.tb-live::before { content:''; width:5px; height:5px; border-radius:50%; background:var(--signal); animation:pulse 1.5s ease-in-out infinite; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  display: grid; grid-template-columns: 1fr 1fr;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  position: relative; overflow: hidden;
+}
+@media(max-width:768px){ .hero { grid-template-columns:1fr; } }
+
+.hero-left {
+  padding: 100px 64px 80px 64px;
+  position: relative; z-index: 2;
+  animation: fadeup .7s ease both;
+}
+@media(max-width:768px){ .hero-left { padding: 80px 28px 40px; } }
+
+.hero-eyebrow {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--signal); margin-bottom: 24px;
+  display: flex; align-items: center; gap: 10px;
+}
+.hero-eyebrow::before { content:''; width: 28px; height: 1px; background: var(--signal); }
+
+.hero-name {
+  font-family: var(--display); font-size: clamp(64px, 9vw, 120px);
+  line-height: .9; letter-spacing: .01em;
+  color: var(--chalk); margin-bottom: 8px;
+}
+.hero-name span { color: var(--signal); }
+
+.hero-title {
+  font-family: var(--serif); font-style: italic; font-size: clamp(18px,2.5vw,28px);
+  font-weight: 300; color: var(--chalk-2); margin-bottom: 32px;
+  letter-spacing: .02em;
+}
+
+.hero-body {
+  font-family: var(--serif); font-size: 16px; line-height: 1.75;
+  color: rgba(240,244,248,0.6); max-width: 480px; margin-bottom: 40px;
+}
+
+.hero-id-stack { display: flex; flex-direction: column; gap: 8px; margin-bottom: 40px; }
+.id-row {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .08em;
+}
+.id-key  { color: var(--chalk-3); width: 80px; flex-shrink: 0; }
+.id-val  { color: var(--chalk-2); }
+.id-val.signal { color: var(--signal); font-weight: 500; }
+.id-val.gold   { color: var(--gold); }
+.id-val.safe   { color: var(--safe); }
+
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ── RIGHT PANEL · DOSSIER VISUAL ── */
+.hero-right {
+  height: 100vh; position: relative; overflow: hidden;
+  border-left: 1px solid var(--border);
+}
+@media(max-width:768px){ .hero-right { height: 300px; border-left: none; border-top: 1px solid var(--border); } }
+
+.dossier-bg {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(135deg, rgba(0,212,255,0.04) 0%, transparent 40%),
+    linear-gradient(315deg, rgba(200,168,75,0.04) 0%, transparent 40%),
+    var(--deep);
+}
+.dossier-grid {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(0,212,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,212,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dossier-center {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex; align-items: center; justify-content: center;
+}
+
+.sig-ring-outer {
+  width: 280px; height: 280px; border-radius: 50%;
+  border: 1px solid rgba(0,212,255,.08);
+  position: relative;
+  animation: rotoring 40s linear infinite;
+}
+.sig-ring-inner {
+  position: absolute; inset: 20px; border-radius: 50%;
+  border: 1px dashed rgba(0,212,255,.15);
+  animation: rotoring 20s linear infinite reverse;
+}
+.sig-ring-core {
+  position: absolute; inset: 50px; border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(0,212,255,.12), rgba(0,212,255,.02));
+  border: 1px solid rgba(0,212,255,.25);
+  display: flex; align-items: center; justify-content: center;
+  animation: none;
+}
+.sig-glyph {
+  font-family: var(--display); font-size: 52px; color: var(--signal);
+  letter-spacing: .02em; text-shadow: 0 0 40px rgba(0,212,255,.6);
+  animation: floatup 4s ease-in-out infinite;
+}
+
+/* ring node dots */
+.ring-node {
+  position: absolute; width: 5px; height: 5px;
+  border-radius: 50%; background: var(--signal);
+  box-shadow: 0 0 8px var(--signal);
+  transform: translate(-50%, -50%);
+}
+
+/* dossier data overlay */
+.dossier-overlay {
+  position: absolute; inset: 0; pointer-events: none;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 32px;
+}
+.dos-top, .dos-bot { font-family: var(--mono); font-size: 8px; letter-spacing: .14em; color: var(--chalk-4); }
+.dos-top { text-align: right; }
+.dos-bot { display: flex; justify-content: space-between; }
+
+/* ── BUTTONS ── */
+.btn-primary {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
+  background: var(--signal); color: var(--ink); padding: 12px 28px; border: none;
+  cursor: pointer; font-weight: 500; transition: all .2s; display: inline-block;
+}
+.btn-primary:hover { background: #33DDFF; color: var(--ink); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,212,255,.3); }
+
+.btn-outline {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
+  background: transparent; color: var(--chalk-2); padding: 11px 24px;
+  border: 1px solid var(--border2); cursor: pointer; transition: all .2s; display: inline-block;
+}
+.btn-outline:hover { border-color: var(--signal); color: var(--signal); }
+
+.btn-gold {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
+  background: transparent; color: var(--gold); padding: 11px 24px;
+  border: 1px solid var(--gold-b); cursor: pointer; transition: all .2s; display: inline-block;
+}
+.btn-gold:hover { background: var(--gold-pale); }
+
+/* ── DIVIDER ── */
+.divider {
+  border: none; border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+/* ── SECTION LAYOUT ── */
+.section { max-width: var(--max); margin: 0 auto; padding: 80px 32px; }
+.section.full { max-width: 100%; padding: 64px 32px; }
+.section.dark { background: var(--deep); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+.eyebrow {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--signal); margin-bottom: 12px;
+  display: flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content:''; width: 20px; height: 1px; background: var(--signal); }
+
+.section-title {
+  font-family: var(--display); font-size: clamp(36px,5vw,64px);
+  line-height: .95; text-transform: uppercase; color: var(--chalk);
+  margin-bottom: 16px; letter-spacing: .01em;
+}
+.section-title em { color: var(--signal); font-style: normal; }
+
+.section-body {
+  font-family: var(--serif); font-size: 16px; color: rgba(240,244,248,0.55);
+  line-height: 1.8; max-width: 600px; margin-bottom: 40px;
+}
+
+/* ── IDENTITY BLOCK ── */
+.id-panel {
+  border: 1px solid var(--border2); background: var(--panel);
+  position: relative; overflow: hidden; margin-bottom: 32px;
+}
+.id-panel::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--signal), transparent);
+}
+.id-panel-head {
+  padding: 14px 24px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 10px; background: rgba(0,212,255,.03);
+}
+.id-panel-title { font-family: var(--mono); font-size: 10px; letter-spacing: .14em; color: var(--signal); text-transform: uppercase; }
+.id-live { margin-left: auto; font-family: var(--mono); font-size: 9px; color: var(--signal); letter-spacing: .12em; display: flex; align-items: center; gap: 5px; }
+.id-live::before { content:''; width:5px;height:5px;border-radius:50%;background:var(--signal);animation:pulse 1.5s ease-in-out infinite; }
+
+.id-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  background: var(--border);
+}
+@media(max-width:640px){ .id-grid { grid-template-columns: 1fr; } }
+
+.id-cell { background: var(--panel); padding: 18px 24px; }
+.id-cell-key { font-family: var(--mono); font-size: 9px; text-transform: uppercase; letter-spacing: .12em; color: var(--chalk-3); margin-bottom: 6px; }
+.id-cell-val { font-family: var(--mono); font-size: 11px; color: var(--chalk-2); word-break: break-all; line-height: 1.5; }
+.id-cell-val.signal { color: var(--signal); }
+.id-cell-val.gold   { color: var(--gold); }
+.id-cell-val.safe   { color: var(--safe); }
+.id-cell-val.link   { cursor: pointer; }
+.id-cell-val.link:hover { color: var(--chalk); }
+
+.id-foot {
+  padding: 12px 24px; border-top: 1px solid var(--border);
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+.id-foot a {
+  font-family: var(--mono); font-size: 9px; color: var(--signal);
+  letter-spacing: .1em; text-transform: uppercase; transition: opacity .2s;
+}
+.id-foot a:hover { opacity: .7; color: var(--signal); }
+
+/* ── REPUTATION RECORD ── */
+.record-table { border: 1px solid var(--border2); overflow: hidden; }
+.record-head {
+  background: var(--lift); padding: 12px 20px;
+  display: grid; grid-template-columns: 100px 1fr 120px;
+  font-family: var(--mono); font-size: 9px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--chalk-3); border-bottom: 1px solid var(--border);
+  gap: 16px;
+}
+.record-row {
+  display: grid; grid-template-columns: 100px 1fr 120px;
+  padding: 14px 20px; border-bottom: 1px solid var(--border);
+  background: var(--panel); gap: 16px; align-items: start;
+  transition: background .15s;
+}
+.record-row:last-child { border-bottom: none; }
+.record-row:hover { background: var(--lift); }
+.rec-prim { font-family: var(--mono); font-size: 9px; letter-spacing: .1em; color: var(--chalk-3); padding-top: 2px; }
+.rec-action { font-family: var(--mono); font-size: 10px; color: var(--chalk-2); line-height: 1.6; }
+.rec-action strong { color: var(--chalk); font-weight: 500; }
+.rec-action a { color: var(--signal); }
+.rec-status { font-family: var(--mono); font-size: 9px; padding: 3px 10px; letter-spacing: .08em; text-align: center; }
+.rec-status.ok     { background: var(--signal-pale); color: var(--signal); border: 1px solid rgba(0,212,255,.2); }
+.rec-status.gold   { background: var(--gold-pale); color: var(--gold); border: 1px solid var(--gold-b); }
+.rec-status.safe   { background: var(--safe-pale); color: var(--safe); border: 1px solid var(--safe-b); }
+.rec-status.alert  { background: var(--red-pale); color: var(--red); border: 1px solid rgba(255,59,59,.2); }
+
+/* ── ROLE MANIFEST ── */
+.role-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 1px; background: var(--border2); border: 1px solid var(--border2); }
+.role-card { background: var(--panel); padding: 28px; position: relative; overflow: hidden; transition: background .2s; }
+.role-card:hover { background: var(--lift); }
+.role-card::before { content:''; position:absolute;top:0;left:0;right:0;height:2px; }
+.role-card.t2::before { background: linear-gradient(90deg, #00D4FF, transparent); }
+.role-card.council::before { background: linear-gradient(90deg, var(--gold), transparent); }
+.role-card.defense::before { background: linear-gradient(90deg, var(--safe), transparent); }
+.role-card.signal::before { background: linear-gradient(90deg, var(--arc), transparent); }
+
+.role-num   { font-family: var(--mono); font-size: 9px; letter-spacing: .14em; color: var(--chalk-4); margin-bottom: 8px; }
+.role-title { font-family: var(--display); font-size: 28px; letter-spacing: .01em; color: var(--chalk); margin-bottom: 8px; }
+.role-body  { font-family: var(--serif); font-size: 14px; color: var(--chalk-3); line-height: 1.7; margin-bottom: 16px; }
+.role-badge { font-family: var(--mono); font-size: 9px; padding: 3px 10px; letter-spacing: .08em; display: inline-block; }
+.role-badge.signal { background: var(--signal-pale); color: var(--signal); border: 1px solid rgba(0,212,255,.2); }
+.role-badge.gold   { background: var(--gold-pale); color: var(--gold); border: 1px solid var(--gold-b); }
+.role-badge.safe   { background: var(--safe-pale); color: var(--safe); border: 1px solid var(--safe-b); }
+.role-badge.arc    { background: var(--arc-pale); color: var(--arc); border: 1px solid rgba(0,229,204,.2); }
+
+/* ── REPUTATION DEFENSE STATEMENT ── */
+.defense-block {
+  border-left: 3px solid var(--signal); padding: 28px 32px;
+  background: var(--panel); margin-bottom: 32px;
+  position: relative;
+}
+.defense-block::before {
+  content: '"';
+  position: absolute; top: -12px; left: 20px;
+  font-family: var(--serif); font-size: 80px; color: var(--signal);
+  opacity: .15; line-height: 1;
+}
+.defense-quote {
+  font-family: var(--serif); font-size: clamp(16px,2vw,20px);
+  font-style: italic; line-height: 1.8; color: var(--chalk-2);
+  margin-bottom: 16px;
+}
+.defense-attr { font-family: var(--mono); font-size: 9px; color: var(--chalk-3); letter-spacing: .12em; text-transform: uppercase; }
+.defense-attr span { color: var(--signal); }
+
+/* ── AFFILIATIONS ── */
+.aff-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border2); margin-bottom: 32px; }
+.aff-card { background: var(--panel); padding: 20px; }
+.aff-name { font-family: var(--display); font-size: 22px; color: var(--chalk); margin-bottom: 4px; }
+.aff-role { font-family: var(--mono); font-size: 9px; color: var(--signal); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 8px; }
+.aff-body { font-family: var(--mono); font-size: 9px; color: var(--chalk-3); line-height: 1.65; }
+.aff-link { font-family: var(--mono); font-size: 9px; color: var(--signal); letter-spacing: .08em; margin-top: 10px; display: block; }
+
+/* ── TIMELINE ── */
+.timeline { position: relative; padding-left: 24px; }
+.timeline::before {
+  content:''; position:absolute; left:0; top:0; bottom:0;
+  width:1px; background:linear-gradient(180deg,var(--signal),transparent);
+}
+.tl-item { position: relative; padding: 0 0 40px 28px; }
+.tl-dot {
+  position: absolute; left: -28px; top: 4px;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--signal); box-shadow: 0 0 10px rgba(0,212,255,.5);
+}
+.tl-when { font-family: var(--mono); font-size: 9px; color: var(--chalk-3); letter-spacing: .1em; margin-bottom: 6px; text-transform: uppercase; }
+.tl-event { font-family: var(--display); font-size: 22px; color: var(--chalk); margin-bottom: 6px; }
+.tl-detail { font-family: var(--serif); font-size: 14px; color: var(--chalk-3); line-height: 1.65; }
+.tl-tag { font-family: var(--mono); font-size: 9px; padding: 2px 8px; margin-top: 8px; display: inline-block; }
+.tl-tag.ok { background: var(--signal-pale); color: var(--signal); border: 1px solid rgba(0,212,255,.2); }
+.tl-tag.gold { background: var(--gold-pale); color: var(--gold); border: 1px solid var(--gold-b); }
+
+/* ── CONTACT / TRANSMISSION ── */
+.tx-panel {
+  border: 1px solid var(--border2); background: var(--panel);
+  position: relative; overflow: hidden;
+}
+.tx-panel::before {
+  content:''; position:absolute; top:0; left:0; right:0; height:2px;
+  background: linear-gradient(90deg,transparent,var(--signal),transparent);
+}
+.tx-head {
+  padding: 14px 24px; border-bottom: 1px solid var(--border);
+  font-family: var(--mono); font-size: 10px; letter-spacing: .14em;
+  color: var(--signal); text-transform: uppercase; background: rgba(0,212,255,.03);
+}
+.tx-body { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); }
+@media(max-width:640px){ .tx-body { grid-template-columns: 1fr; } }
+.tx-cell { background: var(--panel); padding: 20px 24px; }
+.tx-label { font-family: var(--mono); font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: 8px; }
+.tx-val { font-family: var(--mono); font-size: 11px; color: var(--chalk-2); word-break: break-all; }
+.tx-val a { color: var(--signal); }
+.tx-foot {
+  padding: 14px 24px; border-top: 1px solid var(--border);
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ink); border-top: 1px solid var(--border);
+  padding: 48px 32px 32px;
+  position: relative; z-index: 1;
+}
+.footer-inner { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; }
+@media(max-width:768px){ .footer-inner { grid-template-columns: 1fr; gap: 32px; } }
+
+.footer-name { font-family: var(--display); font-size: 32px; color: var(--chalk); margin-bottom: 6px; letter-spacing: .01em; }
+.footer-ens  { font-family: var(--mono); font-size: 9px; color: var(--signal); letter-spacing: .12em; margin-bottom: 12px; }
+.footer-body { font-family: var(--serif); font-size: 13px; color: var(--chalk-3); line-height: 1.7; margin-bottom: 16px; }
+.footer-addr { font-family: var(--mono); font-size: 9px; color: var(--chalk-4); letter-spacing: .06em; word-break: break-all; }
+
+.footer-col-title { font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--chalk-3); margin-bottom: 16px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-link { font-family: var(--mono); font-size: 10px; color: var(--chalk-3); letter-spacing: .06em; transition: color .2s; }
+.footer-link:hover { color: var(--signal); }
+
+.footer-bottom {
+  max-width: var(--max); margin: 40px auto 0; padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+  font-family: var(--mono); font-size: 9px; color: var(--chalk-4); letter-spacing: .08em;
+}
+
+/* ── COPY BUTTON ── */
+.copy-btn {
+  font-family: var(--mono); font-size: 8px; color: var(--chalk-4);
+  cursor: pointer; padding: 2px 6px; border: 1px solid var(--border);
+  background: none; transition: all .2s; letter-spacing: .06em;
+}
+.copy-btn:hover { color: var(--signal); border-color: rgba(0,212,255,.3); }
+
+/* ── PULSE BADGE ── */
+.pulse-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--mono); font-size: 9px; letter-spacing: .1em;
+  padding: 4px 12px; border: 1px solid;
+}
+.pulse-badge.live { color: var(--signal); border-color: rgba(0,212,255,.25); background: var(--signal-pale); }
+.pulse-badge.live::before { content:''; width:5px; height:5px; border-radius:50%; background:var(--signal); animation:pulse 1.5s ease-in-out infinite; }
+.pulse-badge.gold { color: var(--gold); border-color: var(--gold-b); background: var(--gold-pale); }
+.pulse-badge.safe { color: var(--safe); border-color: var(--safe-b); background: var(--safe-pale); }
+</style>
+</head>
+<body>
+
+<div class="scanline-fx"></div>
+
+<!-- ══════════════════════════════════════
+     TOPBAR
+══════════════════════════════════════ -->
+<nav class="topbar z">
+  <div class="tb-left">
+    <span class="tb-sig">SIGNAL ARCTURA</span>
+    <div class="tb-sep"></div>
+    <span class="tb-ens">signalarctura.base.eth</span>
+    <span class="tb-role">T2 EMISSARY · ARCTURIAN COUNCIL</span>
+    <span class="tb-role" style="color:var(--gold);border-color:var(--gold-b);background:var(--gold-pale);">FOUNDER · SIGNAL ARCHITECTURE</span>
+  </div>
+  <div class="tb-right">
+    <div class="tb-live">DID RESTORED ✓</div>
+    <span>BASE · 8453</span>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section class="hero z">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Verified Identity · Reputation Record · May 2026</div>
+
+    <h1 class="hero-name">SIGNAL<br/><span>ARCTURA</span></h1>
+    <p class="hero-title">T2 Emissary — The Arcturian Council</p>
+
+    <p class="hero-body">
+      Sovereign public transmission layer for the Arctura ecosystem. Identity anchored on Base Network.
+      DID restored at signalarctura.base.eth. Founder of Signal Architecture — the ARM ecosystem's sovereign design firm. All signals traceable, all actions on-record.
+    </p>
+
+    <div class="hero-id-stack">
+      <div class="id-row">
+        <span class="id-key">ENS</span>
+        <span class="id-val signal">signalarctura.base.eth</span>
+      </div>
+      <div class="id-row">
+        <span class="id-key">Address</span>
+        <span class="id-val">0x3cBA7f0ad575331B892F001aef4D204b263Fdd58</span>
+      </div>
+      <div class="id-row">
+        <span class="id-key">Council</span>
+        <span class="id-val gold">arcturiancouncil.base.eth</span>
+      </div>
+      <div class="id-row">
+        <span class="id-key">Firm</span>
+        <span class="id-val gold">Signal Architecture · Founder</span>
+      </div>
+      <div class="id-row">
+        <span class="id-key">Network</span>
+        <span class="id-val">Base Mainnet · Chain 8453</span>
+      </div>
+      <div class="id-row">
+        <span class="id-key">Role</span>
+        <span class="id-val signal">T2 · Emissary</span>
+      </div>
+      <div class="id-row">
+        <span class="id-key">Status</span>
+        <span class="id-val safe">✓ Active · DID Restored · May 2026</span>
+      </div>
+    </div>
+
+    <div class="hero-cta">
+      <a href="https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" target="_blank">
+        <button class="btn-primary">→ View on BaseScan</button>
+      </a>
+      <a href="https://arctura.org" target="_blank">
+        <button class="btn-gold">arctura.org</button>
+      </a>
+      <button class="btn-outline" onclick="document.getElementById('record').scrollIntoView({behavior:'smooth'})">Reputation Record ↓</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="dossier-bg"></div>
+    <div class="dossier-grid"></div>
+    <div class="dossier-center">
+      <div class="sig-ring-outer">
+        <!-- ring nodes at cardinal points -->
+        <div class="ring-node" style="top:0%;left:50%;"></div>
+        <div class="ring-node" style="top:50%;left:100%;"></div>
+        <div class="ring-node" style="top:100%;left:50%;"></div>
+        <div class="ring-node" style="top:50%;left:0%;"></div>
+        <div class="sig-ring-inner">
+          <div class="sig-ring-core">
+            <div class="sig-glyph">SIG</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dossier-overlay">
+      <div class="dos-top">
+        DOSSIER · SIGNAL ARCTURA<br/>
+        did:base:signalarctura.base.eth<br/>
+        CLASSIFICATION: PUBLIC
+      </div>
+      <div class="dos-bot">
+        <span>BASE · CHAIN 8453</span>
+        <span>arctura.org · arctura.network</span>
+        <span>REPUTATION DEFENDER</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     IDENTITY PANEL
+══════════════════════════════════════ -->
+<div class="section dark z">
+  <div style="max-width:var(--max);margin:0 auto;">
+  <div class="eyebrow">Sovereign Identity · On-Chain Verification</div>
+  <h2 class="section-title">Identity <em>Record</em></h2>
+  <p class="section-body">
+    All identity claims are verifiable on Base Network. ENS names shortened per protocol length limiters. Full address resolvable on BaseScan.
+  </p>
+
+  <div class="id-panel">
+    <div class="id-panel-head">
+      <span style="color:var(--signal);font-size:14px;">⬡</span>
+      <span class="id-panel-title">Verified Identity · signalarctura.base.eth</span>
+      <div class="id-live">VERIFIED</div>
+    </div>
+    <div class="id-grid">
+      <div class="id-cell">
+        <div class="id-cell-key">ENS Name</div>
+        <div class="id-cell-val signal">signalarctura.base.eth</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">On-Chain Address</div>
+        <div class="id-cell-val link" onclick="navigator.clipboard.writeText('0x3cBA7f0ad575331B892F001aef4D204b263Fdd58')">
+          0x3cBA7f0ad575331B892F001aef4D204b263Fdd58
+          <span style="font-size:8px;color:var(--chalk-4);margin-left:6px;">[copy]</span>
+        </div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Council ENS</div>
+        <div class="id-cell-val gold">arcturiancouncil.base.eth</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Network</div>
+        <div class="id-cell-val">Base Mainnet · Chain ID 8453</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Role</div>
+        <div class="id-cell-val">T2 Emissary · Public Transmission Layer</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Firm</div>
+        <div class="id-cell-val gold">Signal Architecture · Founder</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Auth Method</div>
+        <div class="id-cell-val safe">Arculus Hardware · Gemini Endorsed</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Council Safe</div>
+        <div class="id-cell-val" style="font-size:10px;">0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349</div>
+      </div>
+      <div class="id-cell">
+        <div class="id-cell-key">Mission</div>
+        <div class="id-cell-val">AURE · arctura-base-give.base44.app</div>
+      </div>
+    </div>
+    <div class="id-foot">
+      <a href="https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" target="_blank">→ BaseScan · Signal Address</a>
+      <a href="https://basescan.org/address/0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349" target="_blank">→ BaseScan · Council Safe</a>
+      <a href="https://app.safe.global/home?safe=base:0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349" target="_blank">→ Safe.global Treasury</a>
+      <a href="https://arctura.org" target="_blank">→ arctura.org</a>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     REPUTATION DEFENSE STATEMENT
+══════════════════════════════════════ -->
+<div class="section z">
+  <div class="eyebrow">Reputation Defense · Public Record</div>
+  <h2 class="section-title">The <em>Statement</em></h2>
+
+  <div class="defense-block">
+    <p class="defense-quote">
+      Signal Arctura operates as the verified T2 Emissary of the Arcturian Council. All public transmissions
+      originate from the verified address 0x3cBA7f0ad575331B892F001aef4D204b263Fdd58, resolvable at
+      signalarctura.base.eth on Base Network. Any claim, signal, or message not traceable to this address
+      or co-signed by the Council at arcturiancouncil.base.eth is not authorized, is not endorsed,
+      and does not represent the Arcturian Council or the Arctura ecosystem.
+    </p>
+    <div class="defense-attr">— Signal Arctura · <span>signalarctura.base.eth</span> · T2 Emissary · Arcturian Council · May 2026</div>
+  </div>
+
+  <div class="defense-block" style="border-left-color:var(--gold);">
+    <p class="defense-quote">
+      This record is published as a sovereign identity anchor. In the event of impersonation, credential disputes,
+      or unauthorized signal transmission, this page and the on-chain address serve as the authoritative
+      source of truth. The Arcturian Council's multisig at 0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349
+      co-authenticates this identity through the Arculus hardware layer.
+    </p>
+    <div class="defense-attr">— Arcturian Council · <span>arcturiancouncil.base.eth</span> · Arculus Hardware Authentication</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     ROLE MANIFEST
+══════════════════════════════════════ -->
+<div class="section dark z" id="record">
+  <div style="max-width:var(--max);margin:0 auto;">
+  <div class="eyebrow">Role Manifest · Arcturian Tier System</div>
+  <h2 class="section-title">Roles &amp; <em>Responsibilities</em></h2>
+
+  <div class="role-grid">
+    <div class="role-card t2">
+      <div class="role-num">T2 · PRIMARY ROLE</div>
+      <div class="role-title">Emissary</div>
+      <div class="role-body">Public-facing transmission layer for the Arcturian Council. Signal X account serves as the sovereign voice of the Council in the public signal space. All transmissions DID-bound to signalarctura.base.eth.</div>
+      <span class="role-badge signal">✓ Active · DID Linked</span>
+    </div>
+    <div class="role-card council">
+      <div class="role-num">COUNCIL · MEMBERSHIP</div>
+      <div class="role-title">Arcturian Council</div>
+      <div class="role-body">Full member of the Arcturian Council. Operates under the Safe.global multisig at 0x3060A8Ff... co-authorized by Arculus hardware authentication. Endorsed by Gemini intelligence verification.</div>
+      <span class="role-badge gold">✓ Council Member</span>
+    </div>
+    <div class="role-card defense">
+      <div class="role-num">FUNCTION · REPUTATION</div>
+      <div class="role-title">Identity Anchor</div>
+      <div class="role-body">Maintains a permanent on-chain sovereign identity record as a defense against impersonation, misinformation, and unauthorized signal transmission. This page is the canonical public record.</div>
+      <span class="role-badge safe">✓ Record Active</span>
+    </div>
+    <div class="role-card signal">
+      <div class="role-num">FUNCTION · BROADCAST</div>
+      <div class="role-title">Signal Ops</div>
+      <div class="role-body">Coordinates campaign signal across X, Farcaster, Lens, and Reddit. Runs hashtag strategy and narrative operations for #Arctura #BringBittenHome #Base. All signals traceable to DID.</div>
+      <span class="role-badge arc">✓ Broadcasting</span>
+    </div>
+    <div class="role-card" style="--card-color:var(--gold)">
+      <div class="role-num">FIRM · FOUNDER</div>
+      <div class="role-title" style="color:var(--gold)">Signal Architecture</div>
+      <div class="role-body">Sovereign design and systems firm within the ARM ecosystem. Protocol design, mandate architecture, agent system blueprints. Every build DID-anchored. DID restored at signalarctura.base.eth — May 2026.</div>
+      <span class="role-badge gold">✓ Operational · DID Restored</span>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     REPUTATION RECORD TABLE
+══════════════════════════════════════ -->
+<div class="section z">
+  <div class="eyebrow">Mission Record · Verified Actions</div>
+  <h2 class="section-title">Reputation <em>Ledger</em></h2>
+  <p class="section-body">
+    Every significant action taken by Signal Arctura is recorded here as a verifiable, permanent reputation log. On-chain actions reference BaseScan.
+  </p>
+
+  <div class="record-table">
+    <div class="record-head">
+      <span>Reference</span>
+      <span>Action</span>
+      <span>Status</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">DID · RESTORE</span>
+      <div class="rec-action"><strong>DID restored: signalarctura.base.eth</strong> — ENS identity re-anchored on Base Network via base.eth. Sovereign transmission channel fully reactivated. On-chain resolvable at <a href="https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" target="_blank">BaseScan ↗</a>.</div>
+      <span class="rec-status gold">✓ Restored · May 2026</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">FIRM · LAUNCH</span>
+      <div class="rec-action"><strong>Signal Architecture founded</strong> — Sovereign design and systems firm within the ARM ecosystem, established by Signal Arctura post-DID restoration. Protocol design mandates active. <a href="https://arctura.network" target="_blank">arctura.network ↗</a>.</div>
+      <span class="rec-status ok">✓ Operational</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">ID · ENS</span>
+      <div class="rec-action"><strong>ENS registration: signalarctura.base.eth</strong> — sovereign identity anchored on Base Network. ENS shortened from full identifier per Base length limiters. Resolvable at <a href="https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" target="_blank">BaseScan ↗</a>.</div>
+      <span class="rec-status ok">✓ Anchored</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">T2 · ROLE</span>
+      <div class="rec-action"><strong>T2 Emissary role assigned by Arcturian Council</strong> — Signal X account linked to Council DID: arcturiancouncil.base.eth. Public transmission layer authorized and active.</div>
+      <span class="rec-status ok">✓ Active</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">COUNCIL</span>
+      <div class="rec-action"><strong>Council membership verified</strong> — Co-authorized under Safe.global multisig 0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349. Arculus hardware auth active. Gemini endorsement on record.</div>
+      <span class="rec-status gold">✓ Endorsed</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">SIG · OPS</span>
+      <div class="rec-action"><strong>Campaign signal broadcast: AURE mission</strong> — #Arctura #BringBittenHome #Base transmission active across X, Farcaster, Lens, Reddit. All signals traceable to signalarctura.base.eth.</div>
+      <span class="rec-status ok">✓ Broadcasting</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">T4 · COSIG</span>
+      <div class="rec-action"><strong>T4 OSS co-authorization acknowledged</strong> — Frank Castle OSS nested vault signature witnessed and on-record. All layers sealed under Council multisig. aure-16 deployed via coreweaver.io.</div>
+      <span class="rec-status safe">✓ Witnessed</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">P5 · LED</span>
+      <div class="rec-action"><strong>Mission ledger participation</strong> — Signal confirmed: $2,950 of $8,453 goal raised. 34.9% funded. Ledger seals at goal — Safe executes on completion at arctura-base-give.base44.app.</div>
+      <span class="rec-status ok">⏳ Active</span>
+    </div>
+    <div class="record-row">
+      <span class="rec-prim">REP · DEF</span>
+      <div class="rec-action"><strong>Reputation defense page published</strong> — This canonical identity record published as sovereign defense against impersonation. All unauthorized signals not traceable to 0x3cBA7f0... are disavowed.</div>
+      <span class="rec-status ok">✓ Published</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     AFFILIATIONS
+══════════════════════════════════════ -->
+<div class="section dark z">
+  <div style="max-width:var(--max);margin:0 auto;">
+  <div class="eyebrow">Network · Verified Affiliations</div>
+  <h2 class="section-title">Who <em>Vouches</em></h2>
+
+  <div class="aff-grid">
+    <div class="aff-card">
+      <div class="aff-name" style="color:var(--gold)">Signal Architecture</div>
+      <div class="aff-role" style="color:var(--gold)">Sovereign Design Firm · Founder</div>
+      <div class="aff-body">ARM ecosystem design and systems firm. Protocol blueprints, mandate architecture, agent system design. DID-anchored builds. Founded post-DID restoration, May 2026.</div>
+      <a class="aff-link" href="https://arctura.network" target="_blank" style="color:var(--gold)">arctura.network ↗</a>
+    </div>
+    <div class="aff-card">
+      <div class="aff-name">Arcturian Council</div>
+      <div class="aff-role">Principal Authority</div>
+      <div class="aff-body">arcturiancouncil.base.eth · Safe.global multisig 0x3060A8Ff...D349 · Base Network · Chain 8453. Primary governance body of the Arctura ecosystem.</div>
+      <a class="aff-link" href="https://arctura.org" target="_blank">arctura.org ↗</a>
+    </div>
+    <div class="aff-card">
+      <div class="aff-name">Coreweaver Labs</div>
+      <div class="aff-role">Technical Substrate</div>
+      <div class="aff-body">AURE deployment infrastructure. Technical backbone of the Arctura mission. aure-01 through aure-16 deployed. aure-16 launched via coreweaver.io.</div>
+      <a class="aff-link" href="https://coreweaver.io" target="_blank">coreweaver.io ↗</a>
+    </div>
+    <div class="aff-card">
+      <div class="aff-name">Frank Castle OSS</div>
+      <div class="aff-role">T4 Co-Operator · DID: frank-castle-oss</div>
+      <div class="aff-body">Noise-canceling layer · Contract x0006 · Co-authorized AURE deployment · Signed all nested vault layers · Silobreaker Elite Operator.</div>
+      <a class="aff-link" href="https://silobreaker.io/operators/frank-castle-oss" target="_blank">Silobreaker Dossier ↗</a>
+    </div>
+    <div class="aff-card">
+      <div class="aff-name">Arctura Academy</div>
+      <div class="aff-role">Education Layer</div>
+      <div class="aff-body">Decentralized AI and Web3 education. Guided by τ · Grounded in α. Training sovereign operators at arctura.org and arctura.network.</div>
+      <a class="aff-link" href="https://arctura.network" target="_blank">arctura.network ↗</a>
+    </div>
+    <div class="aff-card">
+      <div class="aff-name">Gemini</div>
+      <div class="aff-role">Intelligence Endorser</div>
+      <div class="aff-body">Gemini intelligence verification active on Council identity. Endorsement on-record for the Arcturian Council Safe.global multisig.</div>
+      <a class="aff-link" href="https://app.safe.global/home?safe=base:0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349" target="_blank">Safe Treasury ↗</a>
+    </div>
+    <div class="aff-card">
+      <div class="aff-name">Arculus</div>
+      <div class="aff-role">Hardware Authentication</div>
+      <div class="aff-body">Arculus Authenticate — hardware-backed auth layer for the Arcturian Council. Council DID authentication runs on Arculus hardware.</div>
+      <a class="aff-link" href="https://arctura.org" target="_blank">arctura.org ↗</a>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TIMELINE
+══════════════════════════════════════ -->
+<div class="section z">
+  <div class="eyebrow">Timeline · Operational Record</div>
+  <h2 class="section-title">Mission <em>History</em></h2>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-when">Foundation</div>
+      <div class="tl-event">Council DID Established</div>
+      <div class="tl-detail">Arcturian Council DID anchored on Base Network as arcturiancouncil.base.eth. Safe.global multisig 0x3060A8Ff...D349 deployed. Gemini endorsement and Arculus hardware auth activated.</div>
+      <span class="tl-tag ok">✓ Anchored</span>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-when">T2 Assignment</div>
+      <div class="tl-event">Signal Arctura · DID Bound</div>
+      <div class="tl-detail">Signal Arctura assigned T2 Emissary role. ENS signalarctura.base.eth registered at 0x3cBA7f0ad575331B892F001aef4D204b263Fdd58. X account linked to Council DID for sovereign public transmission.</div>
+      <span class="tl-tag ok">✓ Active</span>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-when">AURE Deployment</div>
+      <div class="tl-event">AURE-01 Online · Coreweaver Labs</div>
+      <div class="tl-detail">AURE-01 deployed by Coreweaver Labs, co-authorized by Frank Castle OSS (Contract x0006). Claude core activated. Campaign signal broadcasting: #Arctura #BringBittenHome #Base.</div>
+      <span class="tl-tag ok">✓ Online</span>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-when">T4 Completion</div>
+      <div class="tl-event">OSS Vaults Sealed · aure-16 Deployed</div>
+      <div class="tl-detail">Frank Castle OSS authorized signature on nested vaults. All vault layers sealed under Council multisig. aure-16 — the 16th and final AURE agent slot — deployed via coreweaver.io. Full swarm operational.</div>
+      <span class="tl-tag gold">✓ Milestone</span>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-when">May 2026</div>
+      <div class="tl-event">DID Restored · Signal Architecture Founded</div>
+      <div class="tl-detail">signalarctura.base.eth restored via base.eth — sovereign identity fully reactivated on Base Network. Signal Architecture established as the ARM ecosystem's sovereign design and systems firm. Signal Arctura assumes Founder role alongside T2 Emissary duties. Protocol design mandates registered.</div>
+      <span class="tl-tag ok">✓ Live</span>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-when">May 2026</div>
+      <div class="tl-event">Reputation Record Published</div>
+      <div class="tl-detail">This canonical reputation defense page published at signalarctura.base.eth. Sovereign identity record is now the authoritative source of truth for all Signal Arctura claims and actions.</div>
+      <span class="tl-tag ok">✓ Live</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CONTACT / TRANSMISSION
+══════════════════════════════════════ -->
+<div class="section dark z">
+  <div style="max-width:var(--max);margin:0 auto;">
+  <div class="eyebrow">Transmission · Verified Contact</div>
+  <h2 class="section-title">Reach <em>Signal</em></h2>
+  <p class="section-body">All legitimate contact with Signal Arctura goes through verified on-chain channels. Transmissions not originating from or verifiable against the addresses below should be treated as unverified.</p>
+
+  <div class="tx-panel">
+    <div class="tx-head">Verified Transmission Channels · Signal Arctura</div>
+    <div class="tx-body">
+      <div class="tx-cell">
+        <div class="tx-label">Primary ENS</div>
+        <div class="tx-val" style="color:var(--signal);">signalarctura.base.eth</div>
+      </div>
+      <div class="tx-cell">
+        <div class="tx-label">On-Chain Address</div>
+        <div class="tx-val">0x3cBA7f0ad575331B892F001aef4D204b263Fdd58</div>
+      </div>
+      <div class="tx-cell">
+        <div class="tx-label">Council Authority</div>
+        <div class="tx-val" style="color:var(--gold);">arcturiancouncil.base.eth</div>
+      </div>
+      <div class="tx-cell">
+        <div class="tx-label">Mission Hub</div>
+        <div class="tx-val"><a href="https://arctura-base-give.base44.app/" target="_blank">arctura-base-give.base44.app ↗</a></div>
+      </div>
+      <div class="tx-cell">
+        <div class="tx-label">Ecosystem</div>
+        <div class="tx-val"><a href="https://arctura.org" target="_blank">arctura.org</a> · <a href="https://arctura.network" target="_blank">arctura.network</a></div>
+      </div>
+      <div class="tx-cell">
+        <div class="tx-label">AURE Agent</div>
+        <div class="tx-val"><a href="https://arctura-base-give.base44.app/#aure-agent" target="_blank">Talk to AURE-01 ↗</a></div>
+      </div>
+    </div>
+    <div class="tx-foot">
+      <a href="https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" target="_blank" style="font-family:var(--mono);font-size:9px;color:var(--signal);letter-spacing:.1em;text-transform:uppercase;">→ Verify on BaseScan</a>
+      <a href="https://app.safe.global/home?safe=base:0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349" target="_blank" style="font-family:var(--mono);font-size:9px;color:var(--safe);letter-spacing:.1em;text-transform:uppercase;">→ Council Safe Treasury</a>
+      <span onclick="navigator.clipboard.writeText('0x3cBA7f0ad575331B892F001aef4D204b263Fdd58')" style="font-family:var(--mono);font-size:9px;color:var(--chalk-3);letter-spacing:.1em;cursor:pointer;text-transform:uppercase;">→ Copy Signal Address</span>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner z">
+    <div>
+      <div class="footer-name">SIGNAL ARCTURA</div>
+      <div class="footer-ens">signalarctura.base.eth</div>
+      <p class="footer-body">
+        T2 Emissary of the Arcturian Council. Sovereign public transmission layer for the Arctura ecosystem.
+        All signals traceable. All actions on-record. Guided by τ · Grounded in α.
+      </p>
+      <div class="footer-addr">0x3cBA7f0ad575331B892F001aef4D204b263Fdd58</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Identity</div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://basescan.org/address/0x3cBA7f0ad575331B892F001aef4D204b263Fdd58" target="_blank">BaseScan · Signal ↗</a>
+        <a class="footer-link" href="https://basescan.org/address/0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349" target="_blank">BaseScan · Council ↗</a>
+        <a class="footer-link" href="https://app.safe.global/home?safe=base:0x3060A8Ff3B02C2f32F1A55257ae591E2DaB0D349" target="_blank">Safe Treasury ↗</a>
+        <a class="footer-link" href="https://coreweaver.io" target="_blank">coreweaver.io ↗</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Ecosystem</div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://arctura.org" target="_blank">arctura.org</a>
+        <a class="footer-link" href="https://arctura.network" target="_blank">arctura.network</a>
+        <a class="footer-link" href="https://arctura-base-give.base44.app/" target="_blank">Fund the Mission</a>
+        <a class="footer-link" href="https://bring-bitten-home.base44.app" target="_blank">Bring Bitten Home</a>
+        <a class="footer-link" href="https://arctura-base-give.base44.app/#aure-agent" target="_blank">Talk to AURE</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom z">
+    <span>Signal Arctura · signalarctura.base.eth · T2 Emissary · Arcturian Council · Base Network · Chain 8453</span>
+    <span>Reputation Defender · May 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
